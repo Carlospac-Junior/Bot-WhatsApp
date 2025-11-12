@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    />
+    <title>Automação para WhatsApp</title>
+    <link rel="stylesheet" href="Style.css" />
+</head>
+<body>
+
+    <main class="container">
+
+        <section class="section_QR">
+            <aside class="chat-list">
+                <div class="chat-list-inner">
+                    <h3>QR / Status</h3>
+                    <div>
+                        <img id="qrImg" alt="QR code" class="qr-img" />
+                    </div>
+                    <div>
+                        <button id="logoutBtn" class="Button-deslogar" style="display:none">Deslogar QR</button>
+                        <div id="output"></div>
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <section class="section_Agendamento">
+
+            <div>
+
+                <h1 class="title_wa">Automação para WhatsApp</h1>
+
+            </div>
+
+            <div class="cards-container">
+
+                <div class="Agendamentos_left">
+                    <h2 class="h2_left">Agendar Mensagem</h2>
+
+                    <label for="interval" class="label">Intervalo:</label>
+
+                    <input type="number" id="interval" min="1" placeholder="Ex: 60" class="big-input" />
+
+                    <label for="message" class="label">Mensagem:</label>
+
+                    <textarea id="message" rows="6" class="big-textarea" required></textarea>
+
+                    <div class="button-container">
+                        <button id="scheduleBtn" type="submit" form="botForm" class="btn main">Programar</button>
+                    </div>
+
+                    <label class="label">Agendamentos:</label>
+                    <div id="schedulesList" class="box-list"></div>
+
+                </div>
+
+                <div class="Agendamentos_right">
+                    <h2 class="h2_Right">Contatos</h2>
+
+                    <label class="label" style="margin-top:12px;">Contatos salvos:</label>
+                    <div id="contactsList" class="box-list" style="min-height:80px;max-height:160px;overflow:auto;padding:8px"></div>
+                    <div style="display:flex;gap:8px;margin-top:8px;">
+                        
+                        <button id="clearContacts" class="btn" style="background:#ff6b6b;color:#fff;border:none;padding:8px 12px;border-radius:6px;">Limpar Contatos</button>
+                    </div>
+                    <div class="button-container-import">
+                        <input type="file" id="fileInput" accept=".txt,.csv" />
+                        <button id="importContactsBtn" type="button" class="btn main">Importar</button>
+                    </div>
+                    
+                    <div class="add-contacts-section">
+                        <div class="button-container">
+
+                            <input type="text" id="nome-contato" placeholder="nome:" class="big-input">
+
+                            <input type="text" id="numero-contato" placeholder="número:" class="big-input">
+
+                        </div>
+                        <div class="button-container">
+                            <button id="addContactsBtn" type="button" class="btn main">Adicionar Contatos</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+    </main>
+    <script src="Script.js"></script>    
+</body>
+

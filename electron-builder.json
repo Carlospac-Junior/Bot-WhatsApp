@@ -1,0 +1,18 @@
+{
+  "appId": "com.whatsappbot.desktop",
+  "productName": "WhatsAppBot Desktop",
+  "directories": {
+    "output": "dist"
+  },
+  "files": [
+    "main.js",
+    "server.js",
+    "index.html",
+    "data/**",
+    "uploads/**",
+    "wwebjs_auth/**"
+  ],
+  "win": {
+    "target": "nsis"
+  }
+}
